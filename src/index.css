@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 43% 91%;
+    --foreground: 0 45% 30%;
+
+    --card: 30 30% 94%;
+    --card-foreground: 0 45% 30%;
+
+    --popover: 0 43% 91%;
+    --popover-foreground: 0 45% 30%;
+
+    --primary: 0 55% 72%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 30% 85%;
+    --secondary-foreground: 0 45% 30%;
+
+    --muted: 0 20% 88%;
+    --muted-foreground: 0 15% 55%;
+
+    --accent: 0 60% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 25% 82%;
+    --input: 0 25% 82%;
+    --ring: 0 55% 72%;
+
+    --radius: 0.75rem;
+
+    --font-handwritten: 'Caveat', cursive;
+    --font-serif: 'Playfair Display', serif;
+
+    --shadow-soft: 0 4px 20px rgba(200, 150, 150, 0.15);
+    --shadow-letter: 0 2px 12px rgba(180, 130, 130, 0.12);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-serif);
+  }
+}
